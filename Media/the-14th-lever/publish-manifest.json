@@ -1,0 +1,34 @@
+{
+  "series": "the-14th-lever",
+  "series_title": "The 14th Lever",
+  "disclaimer": "Dramatized reenactments. Alternative history timeline for educational discussion.",
+  "episodes": [
+    {
+      "id": "ep01",
+      "title": "Aid and Comfort",
+      "slug": "ep01-aid-and-comfort",
+      "target_duration_sec": 840,
+      "master": "Media/the-14th-lever/03-masters/ep01-aid-and-comfort/ep01_master_16x9.mov",
+      "script": "Media/the-14th-lever/01-scripts/ep01-aid-and-comfort.md",
+      "site_path": "/shows/the-14th-lever/ep01",
+      "youtube": {
+        "video_id": "",
+        "playlist_id": "",
+        "published_at": ""
+      },
+      "snippets": [
+        {
+          "id": "ep01_hook_60s",
+          "file": "Media/the-14th-lever/04-vertical/ep01/ep01_hook_60s.mp4",
+          "in_point": "00:02:14",
+          "out_point": "00:03:14",
+          "platforms": {
+            "tiktok": { "post_id": "", "published_at": "" },
+            "youtube_shorts": { "post_id": "", "published_at": "" },
+            "facebook_reels": { "post_id": "", "published_at": "" }
+          }
+        }
+      ]
+    }
+  ]
+}
